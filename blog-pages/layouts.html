@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Layouts</title>
+    <link rel="icon" type="image/x-icon" href="../assets/favicon.webp">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* layout example styling */
+
+        section > div {
+            background-color: var(--primary-colour);
+        }
+
+        #fixed-width-example {
+            width: 200px;
+            height: 100px;
+        }
+
+        #liquid-example {
+            width: 25%;
+            height: 100px;
+        }
+
+        #elastic-example {
+            width: 8em;
+            height: 100px;
+        }
+
+        @media only screen and (min-width: 500px) {
+            #responsive-example {
+                width: 200px;
+                height: 100px;
+            }
+        }
+
+        @media only screen and (max-width: 500px) {
+            #responsive-example {
+                width: 100px;
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <img src="../assets/waffle.webp" id="navbar-toggle" alt="">
+    <aside id="navbar" style="display: flex;">
+        <p title="You are here">Blog pages</p>
+        <a href="../settings.html">Settings</a>
+    </aside>
+    <article>
+        <h1>Layouts</h1>
+        <p>In CSS, there are a variety of layouts that can be used. </p>
+        <section>
+            <h2>Fixed-width</h2>
+            <p><span class="emphasised-text">Fixed width layouts</span> are layouts that remain a specified size regardless of the size of the browser window.</p>
+            <p>They are typically used when the designer of the website wants more control of how the elements are laid out alongside allow for consistency.</p>
+            <h3>Advantages</h3>
+            <ul>
+                <li>They promote the highest form of consistency in terms of appearance - it will look identical on every device</li>
+                <li>They are easily customisable in terms of their design</li>
+            </ul>
+            <h3>Disadvantages</h3>
+            <ul>
+                <li>Smaller screen resolutions may have horizontal overflow [scroll] which can be inconvenient for the user</li>
+                <li>Larger screen resolutions may experience excessive whitespace which can affect the effectiveness of the design</li>
+            </ul>
+            <h3>Example</h3>
+            <div id="fixed-width-example"></div>
+            <p>This rectangle will have the dimensions of 200px &#215; 100px regardless of the browser screen width.</p>
+        </section>
+        <section>
+            <h2>Liquid</h2>
+            <p><span class="emphasised-text">Liquid layouts</span> are layouts that are based percentages of the current browser window size.</p>
+            <p>They are typically used when the designer has a lot of info to show that they want to display in as compact a space as possible. They remain consistent in relevant size regardless of browser dimensions.</p>
+            <h3>Advantages</h3>
+            <ul>
+                <li>There is no whtiespace since the layout is able to expand / contract to fill the available space</li>
+                <li>Liquid layouts provide consistency in relative widths, allowing designs to respond dynamically to user needs such as larger font sizes</li>
+            </ul>
+            <h3>Disadvantages</h3>
+            <ul>
+                <li>They don't allow for as precise control over the width/size of elements in the page</li>
+                <li>Lack of compatibility with fixed-width elements in the page which can lead to increase in sizes regardless of desginer choices and/or force overlaps</li>
+            </ul>
+            <h3>Example</h3>
+            <div id="liquid-example"></div>
+            <p>This rectangle will be 25% the width of the <span class="emphasised-text">parent element</span> [element in which the rectangle is contained].</p>
+        </section>
+        <section>
+            <h2>Elastic</h2>
+            <p><span class="emphasised-text">Elastic layouts</span> have assigned widths which use <span class="emphasised-text">em</span> - CSS units that equate to the height of the font [1em equates to the height of the font, 2em equates to twice that, etc.]</p>
+            <p>In this layout, adjusting the size of the font allows the containers of the fonts alongside other elements to also adjust in size.</p>
+            <h3>Advantages</h3>
+            <ul>
+                <li>Elastic layouts don't depend on the resolution / dimensions of the display</li>
+                <li>Elements remain proportional to user's configuration as layouts are aligned with font size</li>
+            </ul>
+            <h3>Disadvantages</h3>
+            <ul>
+                <li>Resizing the layout can disrupt the format of the text</li>
+                <li>Can be complex due to the calculations required alongside there not being a way to create functions/conversions in CSS</li>
+            </ul>
+            <h3>Example</h3>
+            <div id="elastic-example"></div>
+            <p>Since the font size adapts to the screen dimensions, the rectangle will stretch in size when the screen is and vice versa.</p>
+        </section>
+        <section>
+            <h2>Responsive</h2>
+            <p><span class="emphasised-text">Responsive layouts</span> are layouts that adapt to the device's layout/dimensions by using methods such as <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries">media queries</a>.</p>
+            <p>These are typically used when the designer wants to support device switching when using the website - responsiveness helps with consistency and relatively sizing elements.</p>
+            <h3>Advantages</h3>
+            <ul>
+                <li>Boosts rankings in <a href="https://developer.mozilla.org/en-US/docs/Glossary/SEO">SEO</a> due to mobile-friendliness</li>
+                <li>Offers versatility in the long run as websites are evolving to be more responsive</li>
+            </ul>
+            <h3>Disadvantages</h3>
+            <ul>
+                <li>More time-consuming to configure which can cause delays in development</li>
+                <li>Can be complex to design alongside develop, making it hard to add effectively.</li>
+            </ul>
+            <h3>Example</h3>
+            <div id="responsive-example"></div>
+            <p>This rectangle will have a 2:1 ratio when the screen width &gt; 500px, and have a 1:2 ratio when screen width &lt; 500px.</p>
+        </section>
+        <button onclick="location.href='../index.html'" type="button"><img src="../assets/arrow.svg" style="transform: rotate(180deg);" alt="">Back to main blog page</button>
+    </article>
+    <script src="../script.js"></script>
+</body>
+</html> 

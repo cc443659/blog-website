@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Box model</title>
+    <link rel="icon" type="image/x-icon" href="../assets/favicon.webp">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <img src="../assets/waffle.webp" id="navbar-toggle" alt="">
+    <aside id="navbar" style="display: flex;">
+        <p title="You are here">Blog pages</p>
+        <a href="../settings.html">Settings</a>
+    </aside>
+    <article>
+        <h1>CDNs</h1>
+        <p>A <span class="emphasised-text">CDN</span> [Content Delivery Network] is a network of servers that are interconnected with one another over a geographical radius that cache data close to end users, making it easier for data-heavy applications to load assets.</p>
+        <section>
+            <h2>Popular CSS CDNs</h2>
+            <section>
+                <h3>Google Fonts</h3>
+                <p><span class="emphasised-text">Google Fonts</span> is a CDN that allows users to load fonts onto their website.</p>
+                <h4>Pros</h4>
+                <ul>
+                    <li>Royalty free fonts at your disposal</li>
+                    <li>Convenient to implement</li>
+                </ul>
+                <h4>Cons</h4>
+                <ul>
+                    <li>May be unpredictable in different environments [i.e. regional, browser]</li>
+                    <li>Lack of control - silent updates may occur making the design inconsistent</li>
+                </ul>
+            </section>
+            <section>
+                <h3>Bootstrap</h3>
+                <p><span class="emphasised-text">Bootstrap</span> is a CDN that allows users to import CSS preset styles.</p>
+                <h4>Pros</h4>
+                <ul>
+                    <li>Design consistency across browsers</li>
+                    <li>Responsive design within various screen sizes / devices</li>
+                </ul>
+                <h4>Cons</h4>
+                <ul>
+                    <li>Complex to learn how to customise</li>
+                    <li>Performance issues / bloat</li>
+                </ul>
+            </section>
+            <section>
+                <h3>TailwindCSS</h3>
+                <p><span class="emphasised-text">TailwindCSS</span> is a utility-first CSS framework that allows users to use predefined classes to customise the appearance of HTML elements</p>
+                <h4>Pros</h4>
+                <ul>
+                    <li>High control when it comes to <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Media_queries#how_to_choose_breakpoints">breakpoints</a>.</li>
+                    <li>Highly customisable appearance</li>
+                </ul>
+                <h4>Cons</h4>
+                <ul>
+                    <li>Large HTML files due to many classes being used</li>
+                    <li>Has limited capabilities</li>
+                </ul>
+            </section>
+        </section>
+        <section>
+            <h2>Hosting via website vs Using a CDN</h2>
+            <p>An example of a framework that can be delivered through a CDN is <span class="emphasised-text">Bootstrap</span> - </p>
+            <section>
+                <h3>Hosting via website</h3>
+                <ul>
+                    <li>Can cause more <a href="https://developer.mozilla.org/en-US/docs/Glossary/Bandwidth">bandwidth</a> as the network has to load more local files</li>
+                    <li>Allows for deeper customisation as <a href="https://www.w3schools.com/sass/sass_intro.asp">Sass</a> can be accessed and recompiled via local files</li>
+                    <li>The response will come from the same location as the local files which may increase load times if not geographically close to the end user</li>
+                    <li>Has no third party reliance so is more reliable in the case of downtime</li>
+                </ul>
+            </section>
+            <section>
+                <h3>Using a CDN</h3>
+                <ul>
+                    <li>Reduces the amount of bandwidth used by the server</li>
+                    <li>Can be limited in customisation abilities due to lack of access to internal workings</li>
+                    <li>It ensures the response will come from somewhere geographically close</li>
+                    <li>Increases the <a href="https://www.cloudflare.com/learning/cdn/what-is-a-cache-hit-ratio/">cache-hit ratio</a> as it is like a cache and can therefore fulfil more requests</li>
+                </ul>
+            </section>
+        </section>
+        <section>
+            <h2></h2>
+        </section>
+        <button onclick="location.href='../index.html'" type="button"><img src="../assets/arrow.svg" style="transform: rotate(180deg);" alt="">Back to main blog page</button>
+    </article>
+    <script src="../script.js"></script>
+</body>
+</html>

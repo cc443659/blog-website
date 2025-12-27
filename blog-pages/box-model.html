@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Box model</title>
+    <link rel="icon" type="image/x-icon" href="../assets/favicon.webp">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        .container-content {
+            background-color: var(--primary-colour);
+            z-index: 4;
+            position: relative;
+            width: 150px;
+            height: 75px;
+        }
+        .container-padding {
+            background-color: var(--secondary-colour);
+            position: relative;
+            z-index: 3;
+            width: 200px;
+            height: 125px;
+        }
+        .container-padding > .container-content {
+            top: 25px;
+            left: 25px;
+        }
+
+        .container-padding, .border {
+            border: 5px solid var(--tertiary-colour);
+        }
+
+        .container-margin {
+            background-color: var(--quarternary-colour);
+            position: relative;
+            z-index: 2;
+            width: 250px;
+            height: 175px;
+        }
+
+        .container-margin > .container-padding {
+            top: 20px;
+            left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <img src="../assets/waffle.webp" id="navbar-toggle" alt="">
+    <aside id="navbar" style="display: flex;">
+        <p title="You are here">Blog pages</p>
+        <a href="../settings.html">Settings</a>
+    </aside>
+    <article>
+        <h1>Box model</h1>
+        <p>The <span class="emphasised-text">box model</span> is a well-known CSS diagram that depicts how elements [or, boxes, as known in this model] interact with eachother in terms of spacing and layout. There are different components to the box model, such as...</p>
+        <section>
+            <h2>Content</h2>
+            <p>These are the actual content / element. All elements in HTML are treated as boxes, hence the box model. It is the innermost layer in the model.</p>
+            <div class="container-content"></div>
+        </section>
+        <section>
+            <h2>Padding</h2>
+            <p>This denotes the whitespace between the inner content of the box and the edge, or border as explained below.</p>
+            <div class="container-padding">
+                <div class="container-content"></div>
+            </div>
+        </section>
+        <section>
+            <h2>Border</h2>
+            <p>This is a stroke that lies on the edge of the padding of the content box, before the margin.</p>
+            <div class="container-padding border">
+                <div class="container-content"></div>
+            </div>
+        </section>
+        <section>
+            <h2>Margin</h2>
+            <p>This is how far away from separate elements the content is. It lies on the edge of the border.</p>
+            <div class="container-margin">
+                <div class="container-padding border">
+                    <div class="container-content"></div>
+                </div>
+            </div>
+        </section>
+        <button onclick="location.href='../index.html'" type="button"><img src="../assets/arrow.svg" style="transform: rotate(180deg);" alt="">Back to main blog page</button>
+    </article>
+    <script src="../script.js"></script>
+</body>
+</html>
